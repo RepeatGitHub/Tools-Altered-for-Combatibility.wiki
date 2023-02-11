@@ -31,10 +31,14 @@ Using the example of the Cool Emerald Tools mod, look at the values of the Emera
 
 Once that's done, time to actually change the values according to your calculations.
 For Attack Damage, paste this code in its respective section for each of the attack damage values you want to set them to.
+
 > <item:!!!ITEMIDHERE>.anyDamage().addGlobalAttributeModifier(<attribute:minecraft:generic.attack_damage>, IItemStack.BASE_ATTACK_DAMAGE_UUID, "Tool modifier", !!!DAMAGEHERE, AttributeOperation.ADDITION, [<constant:minecraft:equipmentslot:mainhand>]);
+
 (Replace the !!!ITEMIDHERE with your item id in the format "modid:item", which you can find the ID of any item ingame by doing F3+H to enable advanced tooltips, and hovering over the item in your inventory. Also, replace !!!DAMAGEHERE with the damage you want the tool to deal, minus one. If you wanted something to have 5 Attack Damage, put 4.0, since the damage is adding to your fist damage, which is 1.0.)
 For Attack Speed, paste this code into its respective section for each of the attack speed values you want to set them to.
+
 > <item:!!!ITEMIDHERE>.anyDamage().addGlobalAttributeModifier(<attribute:minecraft:generic.attack_speed>, IItemStack.BASE_ATTACK_SPEED_UUID, "Tool modifier", !!!SPEEDHERE, AttributeOperation.ADDITION, [<constant:minecraft:equipmentslot:mainhand>]);
+
 (Again, replace the !!!ITEMIDHERE with your item id as explained above, and replace !!!SPEEDHERE with the speed you want the tool to have, minus 4. (It's completely normal for this number to go into the negatives.) If you wanted something to have 1.2 Attack Speed, put -2.8, since the attack speed is adding to (or subtracting from) your fist's base attack speed, which is 4.0.)
 
 And voila, you're done!
