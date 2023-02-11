@@ -4,17 +4,17 @@ Effectively, at line 50 and beyond in [the script](https://github.com/RepeatGitH
 
 Let's give the example of adding combatibility to a theoretical mod named "Cool Emerald Tools" with the namespace "coolemeraldtools".
 In your script (of which is inside your fork of this project), insert the following code right above the line with "#onlyif modloaded upgradednetherite".
-`#onlyif modloaded coolemeraldtools
-//// Attack Speed
-// Pickaxes
-// Shovels
-// Hoes
-
-//// Attack Damage
-// Pickaxes
-// Shovels
-// Hoes
-#endif`
+`#onlyif modloaded coolemeraldtools`
+`//// Attack Speed`
+`// Pickaxes`
+`// Shovels`
+`// Hoes`
+``
+`//// Attack Damage`
+`// Pickaxes`
+`// Shovels`
+`// Hoes`
+`#endif`
 This is the way I structure each individual mod's combatibility changes, however you can structure it however you want. (For the sake of the tutorial, I will be referencing this structure.)
 
 Now, this is where the real fun begins.
