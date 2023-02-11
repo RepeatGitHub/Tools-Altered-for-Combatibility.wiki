@@ -9,7 +9,6 @@ In your script (of which is inside your fork of this project), insert the follow
     // Pickaxes
     // Shovels
     // Hoes
-    
     //// Attack Damage
     // Pickaxes
     // Shovels
