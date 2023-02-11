@@ -1,0 +1,1 @@
+(i just spent like half an hour copying values from a Google Sheet to Github on the Vanilla Item Values page, i don't think i'll be able to do that again for like 10+ more tiers of items)
