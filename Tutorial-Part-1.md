@@ -4,7 +4,7 @@ Step 1: Make a Fork.
 Simply put, go press the button on the top right that says "Fork", and fork the project.
 
 Step 2: Edit the code.
-In your fork of the project, edit the code to make changes and implement combat-related changes for your favorite mods. (This is explained further in Tutorial Part 2.)
+In your fork of the project, edit the code to make changes and implement combat-related changes for your favorite mods. (This is explained further in [Tutorial Part 2](https://github.com/RepeatGitHub/Tools-Altered-for-Combatibility/wiki/Tutorial-Part-2).)
 
 Step 3: Make a pull request.
 Using your fork of the project, make a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork). This doesn't immediately change the code for the mod, but it will suggest the changes you made to me. If I see them as balanced and fitting for the mod, I'll add the code into this mod, and you'll see your changes in the next update! (I'll also add you to the credits.)
