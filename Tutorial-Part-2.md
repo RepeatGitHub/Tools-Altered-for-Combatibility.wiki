@@ -29,8 +29,11 @@ Once that's done, time to actually change the values according to your calculati
 For Attack Damage and Attack Speed, paste this code in its respective section of your if statement.
 
 > event.modify('!!!ITEMIDHERE', item => {
+
 >   item.tier.tierOptions.attackDamageBonus = !!!DAMAGEHERE
+
 >   item.tier.tierOptions.speed = !!!SPEEDHERE
+
 > })
 
 (Replace the !!!ITEMIDHERE with your item id in the format "modid:item", which you can find the ID of any item ingame by doing F3+H to enable advanced tooltips, and hovering over the item in your inventory. For damage, replace !!!DAMAGEHERE with the damage you want the tool to deal, minus one. If you wanted something to have 5 Attack Damage, put 4.0, since the damage is adding to your fist damage, which is 1.0. For speed, replace !!!SPEEDHERE with the speed you want the tool to have, minus 4. (It's completely normal for this number to go into the negatives.) If you wanted something to have 1.2 Attack Speed, put -2.8, since the attack speed is adding to (or subtracting from) your fist's base attack speed, which is 4.0.)
