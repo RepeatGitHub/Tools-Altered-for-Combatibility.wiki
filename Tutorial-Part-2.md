@@ -5,11 +5,18 @@ Effectively, at line 50 and beyond in [the script](https://github.com/RepeatGitH
 Let's give the example of adding combatibility to a theoretical mod named "Cool Emerald Tools" with the namespace "coolemeraldtools".> 
 In your script (of which is inside your fork of this project), insert the following code right under the line with "Modded Tools" on it. (Line 82)
 > if (Platform.isModLoaded('coolemeraldtools')) {
+
 > // Pickaxes
+
+> 
 
 > // Shovels
 
+> 
+
 > // Hoes
+
+> 
 
 > }
 
