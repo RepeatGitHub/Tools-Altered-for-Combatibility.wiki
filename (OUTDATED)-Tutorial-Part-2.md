@@ -1,6 +1,6 @@
 Okay, so this is just gonna explain how the script is structured, so that you can add your own parts of it.
 
-Effectively, at line 50 and beyond in [the script](https://github.com/RepeatGitHub/Tools-Altered-for-Combatibility/blob/main/tac.zs) is devoted to changes to modded tools. As explained in the script itself, you are able to tell which mod's tools are being edited by the "#onlyif modloaded <mod_id>" part above the section of the script you are looking at, closed by a line saying "#endif".
+Effectively, at line 50 and beyond in [the script](https://github.com/RepeatGitHub/Tools-Altered-for-Combatibility/blob/old-main/tac.zs) is devoted to changes to modded tools. As explained in the script itself, you are able to tell which mod's tools are being edited by the "#onlyif modloaded <mod_id>" part above the section of the script you are looking at, closed by a line saying "#endif".
 
 Let's give the example of adding combatibility to a theoretical mod named "Cool Emerald Tools" with the namespace "coolemeraldtools".> 
 In your script (of which is inside your fork of this project), insert the following code right above the line with "#onlyif modloaded upgradednetherite".
